@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6o0060/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 止觀門論頌
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T32/T32n1655.xml
+    old_id: T32n1655
+hash: sha256:064a2d02b8f6b2578fa08459f39b09c5e79c1024c3bc6224c9633bd980f5a0ca

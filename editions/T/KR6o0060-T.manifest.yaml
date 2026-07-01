@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6o0060/T/v1
+canonical_location: https://kanripo.org/bkk/KR6o0060/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 止觀門論頌
+  identifiers:
+    krp: KR6o0060
+    cbeta: T32n1655
+    cbeta_old_id: T32n1655
+    authorityid: CA0004080
+    json_key: T1655
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T32/T32n1655.xml
+    old_id: T32n1655
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6o0060_000-T.yaml, hash: 'sha256:064a2d02b8f6b2578fa08459f39b09c5e79c1024c3bc6224c9633bd980f5a0ca'}
+  - {seq: 1, filename: KR6o0060_001-T.yaml, hash: 'sha256:d757bc161b18a6907e5eae4e1e9728313ac55f59979620d5d818cd3e151da711'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6o0060_000-T.markers.yaml, hash: 'sha256:b81cb1b5e8654b3e809b343e43c0e21aa80b09b7190ef723f41b9a50e8ad32a5'}
+  - {seq: 1, role: markers, filename: assets/KR6o0060_001-T.markers.yaml, hash: 'sha256:08887d4bb1dea8d06da3b686f26e62c9afa1415fb1621fd788e8404182ca5b16'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6o0060_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1554
+  label: 止觀門論頌一卷
+  type: juan
+  level: 1
+hash: sha256:0b7259be979a6ca48c5e0b3f79edf976018304fddce2266a07689271527aec11
