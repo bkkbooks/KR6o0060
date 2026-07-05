@@ -34,9 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6o0060_000.yaml, hash: 'sha256:064a2d02b8f6b2578fa08459f39b09c5e79c1024c3bc6224c9633bd980f5a0ca'}
-  - {seq: 1, filename: KR6o0060_001.yaml, hash: 'sha256:0a1b8ecf4944280cdb7e60a589203301feabcb881c775611f9c726b3c5aa69aa'}
+  - {seq: 1, filename: KR6o0060_001.yaml, hash: 'sha256:d757bc161b18a6907e5eae4e1e9728313ac55f59979620d5d818cd3e151da711'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6o0060_001.markers.yaml, hash: 'sha256:4f4288a3184413d13a19ebe4192f3793092f4408216771d81bc2a0982f014374'}
+  - {seq: 0, role: markers, filename: assets/KR6o0060_000.markers.yaml, hash: 'sha256:cb497d0f2c487b180d8338cc454a9a699baf23d9d31720d82e772038d042a2bd'}
+  - {seq: 1, role: markers, filename: assets/KR6o0060_001.markers.yaml, hash: 'sha256:41a0c066e6142214b9c1d38a2ca2b28a8f5c2c6e7c59b09e1ca0951fd8b9dd58'}
 table_of_contents:
 - ref:
     seq: 1
@@ -48,7 +49,4 @@ table_of_contents:
   label: 止觀門論頌一卷
   type: juan
   level: 1
-hash: sha256:fc779a07ab7702d024874d10b6a1f3348a87b7af620850250363f9e61eeb2c7e
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:e1644c8a508b070e1afccc1f299cc9e5c210d412bcd9c43d2a3e9737ccd9b536
